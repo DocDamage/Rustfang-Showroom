@@ -4,6 +4,14 @@ Open **index.html** in a modern WebGL 2 browser. All 23 machines and 23 alternat
 (46 appearances), their portraits and both forms are included.
 The showroom works offline. It has no account, campaign data, radio downloads or server dependencies.
 
+## Drivers on foot
+
+[Open Vivi’s Reef Ripper alternate](https://docdamage.github.io/Rustfang-Showroom/#sawtooth/driver?alt=1).
+Switch between **Driver** and **Machine**. Choose an original or ALT portrait and use **T** in Driver view
+to cycle three signature kits and three shared kits. The first move previews the selected driver's signature strike.
+
+![Vivi and the driver rack](screenshots/driver-showroom.jpg)
+
 ## Screenshots
 
 ![Ash Marauder robot preview](screenshots/showroom-robot.jpg)
@@ -15,7 +23,7 @@ The showroom works offline. It has no account, campaign data, radio downloads or
 - Select an original or ALT portrait, or press the left and right arrows to change appearance.
 - All alternates are available to preview without a game profile or unlock.
 - Choose Factory paint or preview any of the six prize paints. The share link includes the selected finish.
-- Press T to transform. Select a move to demonstrate it. Play all runs the filtered list for the current form.
+- In Machine view, press T to transform. Select a move to demonstrate it. Play all runs the filtered list for the current form.
 - Drag to orbit. Use the wheel or the + and − controls to zoom. R toggles spin.
 - Pause with Space and replay with Enter while the canvas has focus. Cycle speed for slow motion.
 - H hides the controls for capture. H or Escape restores them.
