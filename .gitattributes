@@ -1,0 +1,2 @@
+# Preserve the generated bundle, including embedded shader sources.
+showroom.js -text linguist-generated=true
