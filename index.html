@@ -12,7 +12,11 @@
   <header>
     <img src="fang.svg" alt="" width="38" height="38"><strong>Rustfang</strong>
     <span>Character showroom</span>
-  <button id="clean" title="Toggle clean view (H)">Clean view</button>
+  <label class="finish" title="Preview prize paint">
+      <i aria-hidden="true"></i>
+      <select id="paint" aria-label="Preview paint"><option value="">Factory paint</option></select>
+    </label>
+    <button id="clean" title="Toggle clean view (H)">Clean view</button>
   </header>
   <main>
     <section id="stage" aria-label="3D turntable">
@@ -50,6 +54,6 @@
     <div id="roster"></div>
     <button id="next" title="Next fighter (→)" aria-label="Next fighter">›</button>
   </nav>
-  <script src="showroom.js"></script>
+  <script src="showroom.js?v=11"></script>
 </body>
 </html>
