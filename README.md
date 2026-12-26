@@ -1,13 +1,19 @@
 # Rustfang Showroom
 
-[Open the live showroom](https://docdamage.github.io/Rustfang-Showroom/)
-
-Open **index.html** in a modern WebGL 2 browser. All 23 machines, their portraits and both forms are included.
+Open **index.html** in a modern WebGL 2 browser. All 23 machines and 23 alternate chassis
+(46 appearances), their portraits and both forms are included.
 The showroom works offline. It has no account, campaign data, radio downloads or server dependencies.
+
+## Screenshots
+
+![Ash Marauder robot preview](screenshots/showroom-robot.jpg)
+
+![Ash Marauder transforming to vehicle](screenshots/showroom-vehicle.jpg)
 
 ## Controls
 
-- Select a portrait or press the left and right arrows to change fighter.
+- Select an original or ALT portrait, or press the left and right arrows to change appearance.
+- All alternates are available to preview without a game profile or unlock.
 - Choose Factory paint or preview any of the six prize paints. The share link includes the selected finish.
 - Press T to transform. Select a move to demonstrate it. Play all runs the filtered list for the current form.
 - Drag to orbit. Use the wheel or the + and − controls to zoom. R toggles spin.
@@ -26,5 +32,5 @@ No build command or external asset host is needed. Keep both license files with 
 
 ## Acknowledgements
 
-[Rustfang](https://github.com/DocDamage/Rustfang/tree/expansion-tombhaul) is distributed under [MIT](LICENSE). The bundled Three.js r170 renderer and geometry utilities
+Rustfang is distributed under [MIT](LICENSE). The bundled Three.js r170 renderer and geometry utilities
 are covered by [their MIT license](THREE-LICENSE.txt).
